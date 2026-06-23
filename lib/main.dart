@@ -1,7 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:habit_tracker/Category.dart';
-import 'Home.dart';
-import 'Category.dart';
+import 'screens/home_screen.dart';
 
 void main() {
   runApp(const MyApp());
@@ -10,15 +8,20 @@ void main() {
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
 
-  // This widget is the root of your application.
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Flutter Demo',
+      title: 'HabitFlow',
+      debugShowCheckedModeBanner: false,
       theme: ThemeData(
+        fontFamily: 'SF Pro Display',
+        useMaterial3: true,
+        colorScheme: ColorScheme.fromSeed(
+          seedColor: const Color(0xFFFF4D8D),
+          brightness: Brightness.light,
+        ),
       ),
-      home: Home(),
+      home: const HomeScreen(),
     );
   }
 }
-
